@@ -1,0 +1,20 @@
+# .github/workflows/smart-greeting.yml
+
+name: ⚡️ Smart Greeting by Noyon Edition
+
+on:
+  workflow_dispatch:  # Manual trigger from GitHub UI
+
+jobs:
+  vibe-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Greet with Swagger
+        run: |
+          echo "🧠 Status: Synced and smooth—like a zero-latency server on caffeine."
+          echo "👋 Hello Md! You're probably out there crafting brilliance again."
+          echo "✨ Me? Just vibing in the cloud, decoding your genius one commit at a time."
